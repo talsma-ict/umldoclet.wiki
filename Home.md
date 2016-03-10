@@ -7,4 +7,4 @@ The UML doclet is a so-called 'doclet' for the JavaDoc tool that generates UML d
 
 ## Usage
 
-_todo_
+See the [[UML Doclet usage]] wiki page.
